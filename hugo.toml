@@ -1,0 +1,20 @@
+baseURL = "https://example.org/"
+languageCode = "en-us"
+title = "Mettaton Starter — Hugo Ananke"
+theme = "ananke"
+
+[params]
+  site_logo = ""
+  background_color_class = "bg-black"
+  recent_posts_number = 3
+  read_more_copy = "Lire la suite"
+
+[menu]
+  [[menu.main]]
+    name = "Accueil"
+    url = "/"
+    weight = 1
+  [[menu.main]]
+    name = "Articles"
+    url = "/posts/"
+    weight = 2
